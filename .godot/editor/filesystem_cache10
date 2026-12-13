@@ -1,0 +1,8 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796662892
+demo.gd::GDScript::1611640220606726791::1796662879::0::1::::<>Control<><>0<>0<><>::
+main.tscn::PackedScene::-1::1796662875::0::1::::<><><>0<>0<><>::res://demo.gd
+README.md::TextFile::-1::1796662890::0::1::::<><><>0<>0<><>::
+run_tests.gd::GDScript::7884776735238011595::1796662883::0::1::::<>SceneTree<><>0<>0<><>::
+::res://core/::1796662873
+monster_forge_lite.gd::GDScript::2839996957339390267::1796662873::0::1::::MonsterForgeLite<>RefCounted<><>0<>0<><>::
