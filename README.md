@@ -26,6 +26,6 @@ Run the demo with `main.tscn`. Tests: run `godot --headless --path . --import` o
 **Kitsmith Monsters** adds 4 more bodies (quad, winged, bug, ghost), 4 animations (attack and hurt too), 6 palettes
 plus palettes from any hue, 3 eye styles, 4 mouths, `randomize_from_seed()` for a whole species in one call, a ready
 `SpriteFrames` resource, and a dock inside the Godot 2D editor with a live animated preview and one-click export.
-The full page will be linked here when it is live.
+Full version: https://cesarlars.itch.io/kitsmith-monsters (free web demo: https://cesarlars.itch.io/kitsmith-monsters-demo)
 
 MIT licensed.
